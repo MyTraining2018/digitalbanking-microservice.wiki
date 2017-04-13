@@ -116,11 +116,11 @@ com.capg.investmentservices.InvestmentApp server configuration.yml
 Important Links
 API Registry
 
-Jan 6, 2016
+### **Jan 6, 2016**
 
 Loan Service has been added. We have also added the dockerfile to containerise the application.
 
-Dec 12, 2016
+### **Dec 12, 2016**
 
 The following have been coded:
 
