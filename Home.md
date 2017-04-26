@@ -59,12 +59,15 @@ It has web.xml so that it can be generated as a WAR and run on Tomcat. You can a
 If you have xampp, then open the control panel, and open the apache httpd.conf.
 
 This is the configuration you need in httpd.conf
+<br>
 Alias /digitalbanking-screens "D:/workspace/digitalbanking/digitalbanking-screens/src/main/webapp"
+<br>
 <Directory "D:/workspace/digitalbanking/digitalbanking-screens/src/main/webapp">
 Options Indexes FollowSymLinks Includes
 AllowOverride All
 Require all granted
 </Directory>
+<br>
 
 You will also need these entries in the httpd.conf file so that you can access multiple ports: RewriteRule .*accservices/(\w+)/(\w+) http://mydigitalbanking.com:8090/accservices// [R]
 RewriteRule .*cardservices/(\w+)/(\w+) http://mydigitalbanking.com:8100/cardservices// [R]
