@@ -50,11 +50,11 @@ Port 8110
 /loanservices/{customerId}/loans - List of loans for a specific customer /loanservices/{loanAccountId}/loan - Loan details for a specific loan
 
 ##Example:
-http://localhost:8110/loanservices/1/loan
-http://localhost:8110/loanservices/2/loan
-http://localhost:8110/loanservices/3/loan
-http://localhost:8110/loanservices/1/loans
-http://localhost:8110/loanservices/2/loans
+http://localhost:8110/loanservices/1/loan<br>
+http://localhost:8110/loanservices/2/loan<br>
+http://localhost:8110/loanservices/3/loan<br>
+http://localhost:8110/loanservices/1/loans<br>
+http://localhost:8110/loanservices/2/loans<br>
 
 #Investment Service#
 
