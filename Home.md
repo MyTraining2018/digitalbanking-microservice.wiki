@@ -40,12 +40,12 @@ Base url: https://github.com/caprepo
 
 Download the code.
 Create a directory d:\workspace\digitalbanking Use these commands
-git clone https://github.com/caprepo/digitalbanking-screens.git
-git clone https://github.com/caprepo/digitalbanking-accountsservice.git
-git clone https://github.com/caprepo/digitalbanking-cardsservice.git
-git clone https://github.com/caprepo/digitalbanking-loanservice.git
-git clone https://github.com/caprepo/digitalbanking-investmentsservice.git
-git clone https://github.com/caprepo/digitalbanking-transferservice.git
+git clone https://github.com/MyTraining2018/digitalbanking-screens.git
+git clone https://github.com/MyTraining2018/digitalbanking-accountsservice.git
+git clone https://github.com/MyTraining2018/digitalbanking-cardsservice.git
+git clone https://github.com/MyTraining2018/digitalbanking-loanservice.git
+git clone https://github.com/MyTraining2018/digitalbanking-investmentsservice.git
+git clone https://github.com/MyTraining2018/digitalbanking-transferservice.git
 
 Once the git downloads are completed, you can change to the project directory and run this command:
 mvn clean install
