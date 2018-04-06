@@ -43,7 +43,7 @@ Create a directory d:\workspace\digitalbanking Use these commands
 git clone https://github.com/MyTraining2018/digitalbanking-screens.git
 git clone https://github.com/MyTraining2018/digitalbanking-accountsservice.git
 git clone https://github.com/MyTraining2018/digitalbanking-cardsservice.git
-git clone https://github.com/MyTraining2018/digitalbanking-loanservice.git
+git clone https://github.com/MyTraining2018/digitalbanking-loansservice.git
 git clone https://github.com/MyTraining2018/digitalbanking-investmentsservice.git
 git clone https://github.com/MyTraining2018/digitalbanking-transferservice.git
 
