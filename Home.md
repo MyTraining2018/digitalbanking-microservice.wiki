@@ -46,6 +46,7 @@ git clone https://github.com/MyTraining2018/digitalbanking-cardsservice.git
 git clone https://github.com/MyTraining2018/digitalbanking-loansservice.git
 git clone https://github.com/MyTraining2018/digitalbanking-investmentsservice.git
 git clone https://github.com/MyTraining2018/digitalbanking-transferservice.git
+git clone https://github.com/MyTraining2018/digitalbanking-txfrjava.git
 
 Once the git downloads are completed, you can change to the project directory and run this command:
 mvn clean install
